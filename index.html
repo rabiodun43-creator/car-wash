@@ -1,0 +1,79 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Washers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Car Washers</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="hero">
+            <h1>Get Your Car Sparkling Clean!</h1>
+            <p>Professional car washing services at your convenience.</p>
+            <button id="learnMoreBtn">Learn More</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="services" class="container">
+            <h2>Our Services</h2>
+            <div class="service-grid">
+                <div class="service-item">
+                    <h3>Basic Wash</h3>
+                    <p>Exterior wash, spot-free rinse, and tire shine.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Deluxe Wash</h3>
+                    <p>Basic wash plus interior vacuum, window cleaning, and dashboard wipe.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Premium Detail</h3>
+                    <p>Deluxe wash plus wax application, carpet shampoo, and leather conditioning.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="container">
+            <h2>About Us</h2>
+            <p>Car Washers has been providing top-quality car cleaning services for over 10 years. Our team of experienced professionals is dedicated to giving your car the best possible treatment, using eco-friendly products and state-of-the-art equipment.</p>
+            <p>Customer satisfaction is our highest priority!</p>
+        </section>
+
+        <section id="contact" class="container">
+            <h2>Contact Us</h2>
+            <p>Ready to get your car clean? Contact us today!</p>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit">Send Message</button>
+            </form>
+            <div id="formMessage" style="display: none; margin-top: 15px; color: green;"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Car Washers. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
